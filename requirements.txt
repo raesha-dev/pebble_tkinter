@@ -1,0 +1,6 @@
+mysql-connector-python>=8.3
+Pillow>=10.0
+qrcode>=7.4
+matplotlib>=3.8
+ttkbootstrap>=1.10
+Flask>=3.0
